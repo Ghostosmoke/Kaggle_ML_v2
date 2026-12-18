@@ -16,5 +16,3 @@
 | 7 | 📝 **Feedback Prize** | Оценка аргументов, DeBERTa | [📄](reports/Feedback_Prize_Report.md) |
 | 8 | 🧮 **AIMO Progress Prize 1** | Олимпиадная математика, Qwen | [📄](reports/AIMO_1_Report.md) |
 | 9 | 🧮 **AIMO Progress Prize 2** | Олимпиадная математика, Qwen + API | [📄](reports/AIMO_2_Report.md) |
-
-## 📁 Структура

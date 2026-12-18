@@ -1,18 +1,19 @@
-# Kaggle_ML_v2
 # 🏆 Kaggle ML Projects
 
 Коллекция решений соревнований Kaggle с подробными отчётами для защиты.
 
 ## 📋 Проекты
 
-| # | Соревнование | Тип задачи | Отчёт |
-|---|---|---|---|
-| 1 | 🍄 **Mushroom Classification** | Табличные данные, XGBoost + CatBoost | [📄](reports/Mushroom_Report.md) |
-| 2 | 🌪️ **Disaster Tweets** | NLP, TF-IDF + трансформеры | [📄](reports/NLP_Disaster_Tweets_Report.md) |
-| 3 | ❓ **TensorFlow QA** | Поиск ответов в Википедии, BERT | [📄](reports/TensorFlow_QA_Report.md) |
-| 4 | 🔬 **Coleridge Initiative** | Поиск датасетов в статьях, NLP | [📄](reports/Coleridge_Initiative_Report.md) |
-| 5 | 🫁 **SIIM Pneumothorax** | Сегментация рентгена, U-Net | [📄](reports/SIIM_Pneumothorax_Report.md) |
-| 6 | 🛍️ **Shopee Product Matching** | Мультимодальный поиск | [📄](reports/Shopee_Report.md) |
-| 7 | 📝 **Feedback Prize** | Оценка аргументов, DeBERTa | [📄](reports/Feedback_Prize_Report.md) |
-| 8 | 🧮 **AIMO Progress Prize 1** | Олимпиадная математика, Qwen | [📄](reports/AIMO_1_Report.md) |
-| 9 | 🧮 **AIMO Progress Prize 2** | Олимпиадная математика, Qwen + API | [📄](reports/AIMO_2_Report.md) |
+| # | Соревнование | Уровень | Тип задачи | Статус |
+|---|---|---|---|---|
+| 1 | 🍄 **Mushroom Classification** | 🟢 Легкий | Табличные данные, XGBoost + CatBoost | ✅ Готов |
+| 2 | 🌪️ **Disaster Tweets** | 🟢 Легкий | NLP, TF-IDF + трансформеры | ✅ Готов |
+| 3 | 🤝 **Contradictory, My Dear Watson** | 🟢 Легкий | Мультиязычный NLI, XLM-RoBERTa | ✅ Готов |
+| 4 | ❓ **TensorFlow 2.0 Question Answering** | 🟡 Средний | Поиск ответов в Википедии, BERT | ✅ Готов |
+| 5 | 📝 **Feedback Prize** | 🟡 Средний | Оценка аргументов, DeBERTa | ✅ Готов |
+| 6 | 🔬 **Coleridge Initiative** | 🟡 Средний | Поиск датасетов в статьях, NLP | ⏳ Скоро |
+| 7 | 🛍️ **Shopee Product Matching** | 🟡 Средний | Мультимодальный поиск | ⏳ Скоро |
+| 8 | 🫁 **SIIM-ACR Pneumothorax** | 🟠 Высокий | Сегментация рентгена, U-Net | ✅ Готов |
+| 9 | 🧮 **AIMO Progress Prize 1** | 🔴 Очень высокий | Олимпиадная математика, Qwen | ⏳ Скоро |
+| 10 | 🧮 **AIMO Progress Prize 2** | 🔴 Очень высокий | Олимпиадная математика, Qwen + API | ⏳ Скоро |
+| 11 | 🤖 **Gemma 4 Developer Agent** | 🔴 Экстремальный | Исследовательский проект, SWE-bench | ⏳ Скоро |

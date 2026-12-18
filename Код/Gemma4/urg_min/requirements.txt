@@ -1,0 +1,9 @@
+# Core retrieval/oracle harness uses only the Python standard library.
+# The packages below are needed only for `--agent hf`.
+
+transformers>=4.40
+accelerate>=0.30
+torch>=2.2
+
+# Optional for `--load-in-4bit`:
+# bitsandbytes>=0.43

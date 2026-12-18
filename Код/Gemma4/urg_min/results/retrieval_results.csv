@@ -1,0 +1,7 @@
+issue_id,method,gold_file,rank,top1,top3,reciprocal_rank
+issue-001,bm25,shop/pricing.py,2,tests/test_pricing.py,tests/test_pricing.py | shop/pricing.py | api/checkout.py,0.5
+issue-001,graph,shop/pricing.py,1,shop/pricing.py,shop/pricing.py | shop/cart.py | api/checkout.py,1.0
+issue-002,bm25,shop/tax.py,2,tests/test_tax.py,tests/test_tax.py | shop/tax.py | api/checkout.py,0.5
+issue-002,graph,shop/tax.py,1,shop/tax.py,shop/tax.py | tests/test_tax.py | api/checkout.py,1.0
+issue-003,bm25,shop/cart.py,1,shop/cart.py,shop/cart.py | api/checkout.py | tests/test_cart.py,1.0
+issue-003,graph,shop/cart.py,1,shop/cart.py,shop/cart.py | tests/test_cart.py | api/checkout.py,1.0

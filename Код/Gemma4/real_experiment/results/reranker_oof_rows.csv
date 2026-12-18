@@ -1,0 +1,73 @@
+instance_id,repo,method,rank,hit@1,hit@5,hit@10,mrr
+mwaskom__seaborn-2848,mwaskom/seaborn,BM25,1,1,1,1,1.0
+mwaskom__seaborn-3010,mwaskom/seaborn,BM25,7,0,0,1,0.14285714285714285
+mwaskom__seaborn-3190,mwaskom/seaborn,BM25,2,0,1,1,0.5
+mwaskom__seaborn-3407,mwaskom/seaborn,BM25,1,1,1,1,1.0
+pallets__flask-4045,pallets/flask,BM25,8,0,0,1,0.125
+pallets__flask-4992,pallets/flask,BM25,1,1,1,1,1.0
+pallets__flask-5063,pallets/flask,BM25,14,0,0,0,0.07142857142857142
+psf__requests-1963,psf/requests,BM25,3,0,1,1,0.3333333333333333
+psf__requests-2148,psf/requests,BM25,1,1,1,1,1.0
+psf__requests-2317,psf/requests,BM25,10,0,0,1,0.1
+psf__requests-2674,psf/requests,BM25,3,0,1,1,0.3333333333333333
+psf__requests-3362,psf/requests,BM25,5,0,1,1,0.2
+psf__requests-863,psf/requests,BM25,2,0,1,1,0.5
+pydata__xarray-3364,pydata/xarray,BM25,3,0,1,1,0.3333333333333333
+pydata__xarray-4094,pydata/xarray,BM25,7,0,0,1,0.14285714285714285
+pydata__xarray-4248,pydata/xarray,BM25,13,0,0,0,0.07692307692307693
+pydata__xarray-4493,pydata/xarray,BM25,25,0,0,0,0.04
+pydata__xarray-5131,pydata/xarray,BM25,18,0,0,0,0.05555555555555555
+pylint-dev__pylint-5859,pylint-dev/pylint,BM25,1,1,1,1,1.0
+pylint-dev__pylint-6506,pylint-dev/pylint,BM25,1,1,1,1,1.0
+pylint-dev__pylint-7080,pylint-dev/pylint,BM25,201,0,0,0,0.004975124378109453
+pylint-dev__pylint-7114,pylint-dev/pylint,BM25,10,0,0,1,0.1
+pylint-dev__pylint-7228,pylint-dev/pylint,BM25,21,0,0,0,0.047619047619047616
+pylint-dev__pylint-7993,pylint-dev/pylint,BM25,3,0,1,1,0.3333333333333333
+mwaskom__seaborn-2848,mwaskom/seaborn,Reranker (no graph features),1,1,1,1,1.0
+mwaskom__seaborn-3010,mwaskom/seaborn,Reranker (no graph features),14,0,0,0,0.07142857142857142
+mwaskom__seaborn-3190,mwaskom/seaborn,Reranker (no graph features),2,0,1,1,0.5
+mwaskom__seaborn-3407,mwaskom/seaborn,Reranker (no graph features),1,1,1,1,1.0
+pallets__flask-4045,pallets/flask,Reranker (no graph features),4,0,1,1,0.25
+pallets__flask-4992,pallets/flask,Reranker (no graph features),1,1,1,1,1.0
+pallets__flask-5063,pallets/flask,Reranker (no graph features),4,0,1,1,0.25
+psf__requests-1963,psf/requests,Reranker (no graph features),1,1,1,1,1.0
+psf__requests-2148,psf/requests,Reranker (no graph features),2,0,1,1,0.5
+psf__requests-2317,psf/requests,Reranker (no graph features),2,0,1,1,0.5
+psf__requests-2674,psf/requests,Reranker (no graph features),4,0,1,1,0.25
+psf__requests-3362,psf/requests,Reranker (no graph features),3,0,1,1,0.3333333333333333
+psf__requests-863,psf/requests,Reranker (no graph features),4,0,1,1,0.25
+pydata__xarray-3364,pydata/xarray,Reranker (no graph features),2,0,1,1,0.5
+pydata__xarray-4094,pydata/xarray,Reranker (no graph features),3,0,1,1,0.3333333333333333
+pydata__xarray-4248,pydata/xarray,Reranker (no graph features),5,0,1,1,0.2
+pydata__xarray-4493,pydata/xarray,Reranker (no graph features),5,0,1,1,0.2
+pydata__xarray-5131,pydata/xarray,Reranker (no graph features),6,0,0,1,0.16666666666666666
+pylint-dev__pylint-5859,pylint-dev/pylint,Reranker (no graph features),7,0,0,1,0.14285714285714285
+pylint-dev__pylint-6506,pylint-dev/pylint,Reranker (no graph features),5,0,1,1,0.2
+pylint-dev__pylint-7080,pylint-dev/pylint,Reranker (no graph features),40,0,0,0,0.025
+pylint-dev__pylint-7114,pylint-dev/pylint,Reranker (no graph features),12,0,0,0,0.08333333333333333
+pylint-dev__pylint-7228,pylint-dev/pylint,Reranker (no graph features),18,0,0,0,0.05555555555555555
+pylint-dev__pylint-7993,pylint-dev/pylint,Reranker (no graph features),5,0,1,1,0.2
+mwaskom__seaborn-2848,mwaskom/seaborn,Reranker (with graph features),1,1,1,1,1.0
+mwaskom__seaborn-3010,mwaskom/seaborn,Reranker (with graph features),19,0,0,0,0.05263157894736842
+mwaskom__seaborn-3190,mwaskom/seaborn,Reranker (with graph features),1,1,1,1,1.0
+mwaskom__seaborn-3407,mwaskom/seaborn,Reranker (with graph features),1,1,1,1,1.0
+pallets__flask-4045,pallets/flask,Reranker (with graph features),4,0,1,1,0.25
+pallets__flask-4992,pallets/flask,Reranker (with graph features),1,1,1,1,1.0
+pallets__flask-5063,pallets/flask,Reranker (with graph features),4,0,1,1,0.25
+psf__requests-1963,psf/requests,Reranker (with graph features),14,0,0,0,0.07142857142857142
+psf__requests-2148,psf/requests,Reranker (with graph features),7,0,0,1,0.14285714285714285
+psf__requests-2317,psf/requests,Reranker (with graph features),6,0,0,1,0.16666666666666666
+psf__requests-2674,psf/requests,Reranker (with graph features),34,0,0,0,0.029411764705882353
+psf__requests-3362,psf/requests,Reranker (with graph features),3,0,1,1,0.3333333333333333
+psf__requests-863,psf/requests,Reranker (with graph features),9,0,0,1,0.1111111111111111
+pydata__xarray-3364,pydata/xarray,Reranker (with graph features),2,0,1,1,0.5
+pydata__xarray-4094,pydata/xarray,Reranker (with graph features),8,0,0,1,0.125
+pydata__xarray-4248,pydata/xarray,Reranker (with graph features),2,0,1,1,0.5
+pydata__xarray-4493,pydata/xarray,Reranker (with graph features),8,0,0,1,0.125
+pydata__xarray-5131,pydata/xarray,Reranker (with graph features),17,0,0,0,0.058823529411764705
+pylint-dev__pylint-5859,pylint-dev/pylint,Reranker (with graph features),7,0,0,1,0.14285714285714285
+pylint-dev__pylint-6506,pylint-dev/pylint,Reranker (with graph features),5,0,1,1,0.2
+pylint-dev__pylint-7080,pylint-dev/pylint,Reranker (with graph features),56,0,0,0,0.017857142857142856
+pylint-dev__pylint-7114,pylint-dev/pylint,Reranker (with graph features),14,0,0,0,0.07142857142857142
+pylint-dev__pylint-7228,pylint-dev/pylint,Reranker (with graph features),20,0,0,0,0.05
+pylint-dev__pylint-7993,pylint-dev/pylint,Reranker (with graph features),6,0,0,1,0.16666666666666666
